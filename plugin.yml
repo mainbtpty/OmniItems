@@ -1,0 +1,10 @@
+name: OmniItems
+version: 1.0.0
+main: com.onitechz.customitems.OmniItems
+api-version: '1.20'
+author: onitechz
+description: An enterprise-grade custom item and resource mapping engine.
+commands:
+  omniitem:
+    description: Opens the custom items administration panel interface.
+    permission: omniitems.admin
