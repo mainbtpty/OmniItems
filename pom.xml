@@ -14,7 +14,6 @@
     </properties>
 
     <dependencies>
-        <!-- Offline Local System Scope Dependency - Immune to network errors -->
         <dependency>
             <groupId>org.spigotmc</groupId>
             <artifactId>spigot-api</artifactId>
