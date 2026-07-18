@@ -13,21 +13,24 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
-    <repositories>
-        <!-- Unbreakable Hub repo for standard Minecraft Core Plugins -->
-        <repository>
-            <id>spigotmc-repo</id>
-            <url>https://spigotmc.org</url>
-        </repository>
-    </repositories>
-
     <dependencies>
-        <!-- Stable, highly compatible development API -->
+        <!-- Offline Local System Scope Dependency - Immune to network errors -->
         <dependency>
             <groupId>org.spigotmc</groupId>
             <artifactId>spigot-api</artifactId>
-            <version>1.20.4-R0.1-SNAPSHOT</version>
-            <scope>provided</scope>
+            <version>1.20.4</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/lib/spigot-api.jar</systemPath>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.3.0</version>
+            </plugin>
+        </plugins>
+    </build>
 </project>
